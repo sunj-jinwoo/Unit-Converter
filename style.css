@@ -1,0 +1,94 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: #d1d5db; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* MAIN CARD */
+#mainDiv {
+    width: 360px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    overflow: hidden; 
+}
+
+/* TOP SECTION */
+#upperDiv {
+    background: linear-gradient(135deg, #6d28d9, #4f46e5);
+    padding: 30px 20px;
+    text-align: center;
+    color: white;
+}
+
+/* HEADING */
+.heading {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* INPUT */
+#inputBox {
+    margin-top: 20px;
+    width: 80%;
+    padding: 12px;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid rgba(255,255,255,0.3);
+    background: transparent;
+    color: white;
+    outline: none;
+}
+
+/* placeholder color */
+#inputBox::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+/* BUTTON */
+#convertBtn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: white;
+    color: #4f46e5;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#convertBtn:hover {
+    background: #e0e7ff;
+}
+
+/* LOWER SECTION */
+#lowerDiv {
+    padding: 20px;
+    background: #f9fafb;
+}
+
+/* RESULT CARDS */
+.lowerHeading {
+    font-size: 14px;
+    margin: 15px 0 5px 0;
+    color: #374151;
+}
+
+/* ANSWER BOX STYLE */
+#meterAnswer,
+#volumeAnswer,
+#massAnswer {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #4b5563;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
